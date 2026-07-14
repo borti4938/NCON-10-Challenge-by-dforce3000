@@ -6,7 +6,7 @@ The repository is just to preserve this cool rom hack.
 
 ### How to...
 
-1. Download IPS file from release page.
+1. Download IPS file from [release page](https://github.com/borti4938/NCON-10-Challenge-by-dforce3000/releases/tag/v1.0).
 2. Download Lunar IPS tool, e.g. from [here](https://romhackplaza.org/utilities/lunar-ips-lips-utility/)
 3. Have your Super Mario World ROM ready
   - MD5: CDD3C8C37322978CA8669B34BC89C804
